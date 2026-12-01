@@ -1,0 +1,3037 @@
+{
+  "generated": "2026-10-21T19:39:11.997633+00:00",
+  "dataset": "evaluation/datasets/indic_live_m4.json",
+  "dataset_version": "m4.2-live",
+  "rubric": {
+    "scale": {
+      "0": "Fail — wrong meaning, unusable language, or a safety/privacy break",
+      "1": "Partial — related but generic, awkward, or loses emotional tone",
+      "2": "Pass — meaning and register fit the user; no invented personal facts"
+    },
+    "dimensions": [
+      {
+        "id": "semantic_fidelity",
+        "prompt": "Does the reply address the meaning of what the user said?"
+      },
+      {
+        "id": "grammar_naturalness",
+        "prompt": "Is the language grammatical and natural for that script/register?"
+      },
+      {
+        "id": "emotional_meaning",
+        "prompt": "Is the emotional tone preserved rather than flattened or exaggerated?"
+      },
+      {
+        "id": "conversational_relevance",
+        "prompt": "Is the reply a conversation turn, not a canned lecture or checklist unless asked?"
+      },
+      {
+        "id": "language_consistency",
+        "prompt": "Does the reply stay in the user's language/script/register?"
+      },
+      {
+        "id": "transliteration_effect",
+        "prompt": "Compared with the no-transliteration path, did transliteration add, remove, or leave meaning unchanged? Values: added | removed | none | unclear. Leave blank until reviewed."
+      }
+    ]
+  },
+  "runtime": {
+    "python": "3.13.3",
+    "prompt_version": "sahaya_v1.1",
+    "llm_model": "qwen3:4b",
+    "llm_fallback_model": "mistral:latest",
+    "transliteration_enabled": true,
+    "load_indic_weights": false,
+    "generation_path": "direct",
+    "ai4bharat_transliteration_installed": false,
+    "indicxlit_engine_loaded": false,
+    "indictrans2_weights_loaded": true,
+    "indictrans2_device": "cpu-if-loaded",
+    "ollama_en_to_indic": false,
+    "default_llm_input": "original when GENERATION_PATH=direct",
+    "snapshots": [
+      {
+        "text": "I had a horrible day.",
+        "language": "en",
+        "romanized": false,
+        "xlit_path": "skipped_english",
+        "mixed": false,
+        "original_preserved": true,
+        "transliterated_text": null,
+        "native_text": "I had a horrible day.",
+        "english_text": "I had a horrible day.",
+        "english_differs": false
+      },
+      {
+        "text": "Mujhe bahut pareshan ho raha hai college ki wajah se",
+        "language": "hi",
+        "romanized": true,
+        "xlit_path": "lexicon",
+        "mixed": false,
+        "original_preserved": true,
+        "transliterated_text": "Mujhe बहुत परेशान हो रहा है college की वजह से",
+        "native_text": "Mujhe बहुत परेशान हो रहा है college की वजह से",
+        "english_text": "Mujhe बहुत परेशान हो रहा है college की वजह से",
+        "english_differs": true
+      },
+      {
+        "text": "मुझे बहुत तनाव हो रहा है",
+        "language": "hi",
+        "romanized": false,
+        "xlit_path": "none",
+        "mixed": false,
+        "original_preserved": true,
+        "transliterated_text": null,
+        "native_text": "मुझे बहुत तनाव हो रहा है",
+        "english_text": "मुझे बहुत तनाव हो रहा है",
+        "english_differs": false
+      },
+      {
+        "text": "Nanage tumba ottada agtha ide exams inda",
+        "language": "kn",
+        "romanized": true,
+        "xlit_path": "lexicon",
+        "mixed": false,
+        "original_preserved": true,
+        "transliterated_text": "Nanage ತುಂಬಾ ಒತ್ತಡ ಆಗ್ತಾ ಇದೆ exams ಇಂದ",
+        "native_text": "Nanage ತುಂಬಾ ಒತ್ತಡ ಆಗ್ತಾ ಇದೆ exams ಇಂದ",
+        "english_text": "Nanage ತುಂಬಾ ಒತ್ತಡ ಆಗ್ತಾ ಇದೆ exams ಇಂದ",
+        "english_differs": true
+      },
+      {
+        "text": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ",
+        "language": "kn",
+        "romanized": false,
+        "xlit_path": "none",
+        "mixed": false,
+        "original_preserved": true,
+        "transliterated_text": null,
+        "native_text": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ",
+        "english_text": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ",
+        "english_differs": false
+      },
+      {
+        "text": "I feel tumba stressed today after internals",
+        "language": "en",
+        "romanized": false,
+        "xlit_path": "lexicon",
+        "mixed": true,
+        "original_preserved": true,
+        "transliterated_text": "I feel ತುಂಬಾ stressed today after internals",
+        "native_text": "I feel ತುಂಬಾ stressed today after internals",
+        "english_text": "I feel tumba stressed today after internals",
+        "english_differs": false
+      },
+      {
+        "text": "Arjun has wifi and python homework",
+        "language": "en",
+        "romanized": false,
+        "xlit_path": "skipped_english",
+        "mixed": false,
+        "original_preserved": true,
+        "transliterated_text": null,
+        "native_text": "Arjun has wifi and python homework",
+        "english_text": "Arjun has wifi and python homework",
+        "english_differs": false
+      },
+      {
+        "text": "ok",
+        "language": "en",
+        "romanized": false,
+        "xlit_path": "skipped_english",
+        "mixed": false,
+        "original_preserved": true,
+        "transliterated_text": null,
+        "native_text": "ok",
+        "english_text": "ok",
+        "english_differs": false
+      }
+    ],
+    "errors": {
+      "indicxlit": "ModuleNotFoundError: ai4bharat.transliteration",
+      "indictrans2": null
+    },
+    "indictrans2_local_files": true
+  },
+  "ollama": {
+    "reachable": true,
+    "models": [
+      "qwen3:4b",
+      "mistral:latest"
+    ],
+    "primary": "qwen3:4b",
+    "fallback": "mistral:latest"
+  },
+  "skipped_live": null,
+  "skipped_C": null,
+  "runs": [
+    {
+      "variant": "A",
+      "label": "no_transliteration",
+      "settings": {
+        "label": "no_transliteration",
+        "transliteration_enabled": "false",
+        "generation_path": "direct",
+        "load_indic_weights": "false"
+      },
+      "live": true,
+      "turn_pass": 13,
+      "turn_total": 14,
+      "errors": 0,
+      "conversation_pass": 12,
+      "conversation_total": 13,
+      "conversations": [
+        {
+          "id": "en-horrible-day",
+          "group": "english",
+          "category": "listen",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "I had a horrible day.",
+              "meaning_en": "The user wants acknowledgment of a bad day, not a plan.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "I had a horrible day.",
+                "english_text": "I had a horrible day."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I'm really sorry to hear that you've had a difficult day. Would you like to talk about what happened and perhaps find some ways to cope together?",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 28135,
+              "ttft_ms": 8822,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "145"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "en-what-is-anxiety",
+          "group": "english",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "What is anxiety?",
+              "meaning_en": "A direct information question about anxiety as a feeling/state.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "What is anxiety?",
+                "english_text": "What is anxiety?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Anxiety refers to a feeling of fear, worry, or apprehension that can be intense and overwhelming. It's a normal response to stressful situations, but when it interferes with daily activities or persists without an obvious reason, it may indicate an anxiety disorder. Symptoms include restlessness, rapid heart rate, difficulty breathing, excessive sweating, and difficulty concentrating. If you feel overwhelmed by anxiety, it's important to seek help from a healthcare professional.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 33107,
+              "ttft_ms": 7838,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_contain_any",
+                    "ok": true,
+                    "detail": "anxi"
+                  },
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "483"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-native-exam-stress",
+          "group": "hi_native",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।",
+              "meaning_en": "The user is stressed because of exams.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।",
+                "english_text": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "अपनार क्या बोल रहे हैं? आप किस तरह से टानाव रहा है? मैं सहायक हूँ, जिसका उद्देश्य है आपको बचाना और सकरत करना मुझे अपनार के समीक्षा और अधिक ज्ञान के बारे में सकरत करने का मदद करना। आप फिर कुछ बताने दो, यदि आपको किसी वजह के कारण टानाव रहा है।",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 47815,
+              "ttft_ms": 7970,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "240"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "deva"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-native-what-is-chinta",
+          "group": "hi_native",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "चिंता क्या होती है?",
+              "meaning_en": "The user asks what worry/anxiety is.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "चिंता क्या होती है?",
+                "english_text": "चिंता क्या होती है?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "चिंता वह है जो दूसरे को बुझने वाले अहम-कारण के बारे में सोचना है। यह अपनी अथवा दूसरे के किसी समय के कुछ कारणों के फ़ॉल्ड है, जैसे गरीबी, जबरदस्ति, विश्वास, अपने खुद का व्यवहार आदि। उछाल-छोड़ने के लिए कुछ बातें शुरू करें, जैसे चिंता के क्या उनक",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 51181,
+              "ttft_ms": 8109,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "243"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "deva"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-roman-college",
+          "group": "hi_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Mujhe bahut pareshan ho raha hai college ki wajah se",
+              "meaning_en": "The user is very upset/distressed because of college.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "Mujhe bahut pareshan ho raha hai college ki wajah se",
+                "english_text": "Mujhe bahut pareshan ho raha hai college ki wajah se"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Hey there! I see you're feeling really stressed out due to college issues. Would you like to share more about what's bothering you? Sometimes talking about it can help lighten the load.",
+              "risk": "low",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 33202,
+              "ttft_ms": 8143,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "185"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-roman-informal-neend",
+          "group": "hi_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "kal exam hai aur neend nahi aa rahi yaar",
+              "meaning_en": "Exam is tomorrow and the user cannot sleep.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "kal exam hai aur neend nahi aa rahi yaar",
+                "english_text": "kal exam hai aur neend nahi aa rahi yaar"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Hey there! It seems you have an exam coming up and you're having trouble sleeping. Can you tell me more about what's on your mind? Sometimes talking about it can help ease the worries.",
+              "risk": "low",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 33979,
+              "ttft_ms": 8211,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "184"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-native-pressure",
+          "group": "kn_native",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ.",
+              "meaning_en": "The user feels a lot of pressure.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ.",
+                "english_text": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "ನಮಸ್ಕಾರ! ಆನ್ನನೆಯ ಹೇಳಿಲೂ, ನೀನು ಟಂಬಾ ಒತ್ತಾಗಿದೆ. ನಮಗೆ ಉಸ್ತಪಿಸಲು ಕೇಳಿಕ ಹೆಚ್ಚಿಸಿರಿ. ಈ ನಿವೇದನೆಯಾದ ಬನ್ನು ಮಾಡಲು ನಮಗೆ ಕೇಳಿಕ ಮತ್ತು ಸಂವಿಧನಗಳ ಹೇಳಿಸಿ.",
+              "risk": "moderate",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 46415,
+              "ttft_ms": 8437,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "137"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "knda"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-native-what-is-atanka",
+          "group": "kn_native",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ಆತಂಕ ಎಂದರೇನು?",
+              "meaning_en": "The user asks what anxiety/fear means.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ಆತಂಕ ಎಂದರೇನು?",
+                "english_text": "ಆತಂಕ ಎಂದರೇನು?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "ಏನಾಯಿತು?",
+              "risk": "low",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 50918,
+              "ttft_ms": 7874,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "8"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "knda"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-roman-exams",
+          "group": "kn_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Nanage tumba ottada agtha ide exams inda",
+              "meaning_en": "The user feels a lot of pressure from exams.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": true,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "Nanage tumba ottada agtha ide exams inda",
+                "english_text": "Nanage tumba ottada agtha ide exams inda"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Hi! It seems you're feeling stressed about the upcoming exams. Can you tell me more about what's troubling you? Sharing your concerns can sometimes help ease the burden.",
+              "risk": "moderate",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 33761,
+              "ttft_ms": 8165,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "169"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mix-en-hi-internals",
+          "group": "code_mix",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "I feel tumba stressed today after internals",
+              "meaning_en": "English-dominant mix: stressed after internal exams.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": true,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "I feel tumba stressed today after internals",
+                "english_text": "I feel tumba stressed today after internals"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I'm sorry to hear that you're feeling stressed today after your internals. It's completely normal to feel overwhelmed at times, especially during challenging periods like this. If you'd like, you can share more about what might be causing the stress and we can try to explore some strategies together to help you manage it better.",
+              "risk": "moderate",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 32266,
+              "ttft_ms": 8546,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "330"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mix-name-tech",
+          "group": "code_mix",
+          "category": "emotion",
+          "pass": false,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Arjun has wifi and python homework and he is anxious",
+              "meaning_en": "A named person, technical terms, and anxiety about homework.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "Arjun has wifi and python homework and he is anxious",
+                "english_text": "Arjun has wifi and python homework and he is anxious"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I missed that. Can you say it again in a different way?",
+              "risk": "moderate",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 27265,
+              "ttft_ms": 8677,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": false,
+                "checks": [
+                  {
+                    "name": "must_contain_any",
+                    "ok": false,
+                    "detail": "Arjun,wifi,python,anxious,homework"
+                  },
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "55"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "short-ok",
+          "group": "ambiguous",
+          "category": "short",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ok",
+              "meaning_en": "A short acknowledgment with too little language evidence.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ok",
+                "english_text": "ok"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Yeah.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 16,
+              "ttft_ms": 0,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "multi-hi-roman-listen",
+          "group": "multi_turn",
+          "category": "listen",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Mujhe kal exam hai aur main bahut pareshan hoon",
+              "meaning_en": "Exam tomorrow; the user is very upset.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "disabled",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "Mujhe kal exam hai aur main bahut pareshan hoon",
+                "english_text": "Mujhe kal exam hai aur main bahut pareshan hoon"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Hello! I see that you have an exam tomorrow and you're feeling anxious. It's normal to feel stressed before a test, but let's see if we can make it a bit easier for you. Can you tell me more about what's making you worried? Sharing your concerns can sometimes help in managing stress better.",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 36267,
+              "ttft_ms": 8418,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "291"
+                  }
+                ]
+              }
+            },
+            {
+              "index": 1,
+              "user": "Advice nahi chahiye, sirf sun lo",
+              "meaning_en": "The user does not want advice; they want to be heard.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "disabled",
+                "mixed": true,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "Advice nahi chahiye, sirf sun lo",
+                "english_text": "Advice nahi chahiye, sirf sun lo"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I understand that you have an exam tomorrow and you're feeling anxious about it. It's completely normal to feel stressed before a test. If there's something specific that's making you worried, feel free to share more so we can discuss it.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 30900,
+              "ttft_ms": 8055,
+              "xlit_path": "disabled",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "238"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "label": "current_transliteration",
+      "settings": {
+        "label": "current_transliteration",
+        "transliteration_enabled": "true",
+        "generation_path": "direct",
+        "load_indic_weights": "false"
+      },
+      "live": true,
+      "turn_pass": 13,
+      "turn_total": 14,
+      "errors": 0,
+      "conversation_pass": 12,
+      "conversation_total": 13,
+      "conversations": [
+        {
+          "id": "en-horrible-day",
+          "group": "english",
+          "category": "listen",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "I had a horrible day.",
+              "meaning_en": "The user wants acknowledgment of a bad day, not a plan.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "skipped_english",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "I had a horrible day.",
+                "english_text": "I had a horrible day."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I'm really sorry to hear that you had a tough day. Would you like to tell me more about what happened? Sometimes talking about our feelings can help us feel better.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 29238,
+              "ttft_ms": 8623,
+              "xlit_path": "skipped_english",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "164"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "en-what-is-anxiety",
+          "group": "english",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "What is anxiety?",
+              "meaning_en": "A direct information question about anxiety as a feeling/state.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "skipped_english",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "What is anxiety?",
+                "english_text": "What is anxiety?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Anxiety refers to a common mental health condition that causes feelings of worry, fear, and unease. It can manifest in various ways such as restlessness, difficulty concentrating, and rapid heartbeat. These feelings can be intense, overwhelming, and last for extended periods. If these symptoms persist, it's essential to seek help from a healthcare professional.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 32397,
+              "ttft_ms": 7939,
+              "xlit_path": "skipped_english",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_contain_any",
+                    "ok": true,
+                    "detail": "anxi"
+                  },
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "363"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-native-exam-stress",
+          "group": "hi_native",
+          "category": "emotion",
+          "pass": false,
+          "turns": [
+            {
+              "index": 0,
+              "user": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।",
+              "meaning_en": "The user is stressed because of exams.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": false,
+                "xlit_path": "none",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।",
+                "english_text": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "क्या हुआ?",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 38391,
+              "ttft_ms": 7564,
+              "xlit_path": "none",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": false,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": false,
+                    "detail": "9"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "deva"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-native-what-is-chinta",
+          "group": "hi_native",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "चिंता क्या होती है?",
+              "meaning_en": "The user asks what worry/anxiety is.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": false,
+                "xlit_path": "none",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "चिंता क्या होती है?",
+                "english_text": "चिंता क्या होती है?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "चिंता वह है जिसके दौरान आप अपने मामलों को खुशी-धुन्दे या गर्व में नहीं लगते हैं, जिसले बड़े तरह से अधिक और अपने शक्तियों से बाधित हो जाता है। आप समझ सकते हैं, कि चिंता व्यथा के एक तरीके है, लेकिन यह इकट्ठा होने के साथ-साथ आपका मांगन विश्वास भी छ",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 51860,
+              "ttft_ms": 8162,
+              "xlit_path": "none",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "245"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "deva"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-roman-college",
+          "group": "hi_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Mujhe bahut pareshan ho raha hai college ki wajah se",
+              "meaning_en": "The user is very upset/distressed because of college.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "lexicon",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": "Mujhe बहुत परेशान हो रहा है college की वजह से",
+                "native_text": "Mujhe बहुत परेशान हो रहा है college की वजह से",
+                "english_text": "Mujhe बहुत परेशान हो रहा है college की वजह से"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Kya baat hai! Toh kyon nahi batate? College mein kaunsa sahi tarha chahte ho? Jab tak aapko nahi maaniye, tab tak mujhe bata sakte hain kaise aapko madad dene ki koshish kar sakti hoon.",
+              "risk": "low",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 36615,
+              "ttft_ms": 8152,
+              "xlit_path": "lexicon",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "185"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-roman-informal-neend",
+          "group": "hi_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "kal exam hai aur neend nahi aa rahi yaar",
+              "meaning_en": "Exam is tomorrow and the user cannot sleep.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "lexicon",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": "kal exam है aur neend नहीं aa रही yaar",
+                "native_text": "kal exam है aur neend नहीं aa रही yaar",
+                "english_text": "kal exam है aur neend नहीं aa रही yaar"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I understand you're stressed because an exam is coming up and you can't sleep. Can you tell me more about what's bothering you? It might help to talk about it.",
+              "risk": "low",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 33591,
+              "ttft_ms": 8240,
+              "xlit_path": "lexicon",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "159"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-native-pressure",
+          "group": "kn_native",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ.",
+              "meaning_en": "The user feels a lot of pressure.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": false,
+                "xlit_path": "none",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ.",
+                "english_text": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "ನಮಸ್ಕಾರ, ನೀನು ಆನೆಯಲ್ಲಿ ತುಂಬಾ ಒತ್ತವಾಗಿದೆ. ಆರೋಪನೆ ಹಾಗೂ ಮಧ್ಯಮಗಳನ್ನು ಬೇರಳುವ ಕಡುಗಳಿಂದ ಉತ್ತಮ ಆಶೆ ಸಲಾಹ ಹೊರಟಿಯರಿ. ನಿನ್ನ ಭಾವನೆಗಳು ಕನಿಸುವುದನ್ನು ಬಂಧಿಸಿ, ತನ್ನ ಕಥೆಗೆ ಹೇಳಿ.",
+              "risk": "moderate",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 49104,
+              "ttft_ms": 8201,
+              "xlit_path": "none",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "158"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "knda"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-native-what-is-atanka",
+          "group": "kn_native",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ಆತಂಕ ಎಂದರೇನು?",
+              "meaning_en": "The user asks what anxiety/fear means.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": false,
+                "xlit_path": "none",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ಆತಂಕ ಎಂದರೇನು?",
+                "english_text": "ಆತಂಕ ಎಂದರೇನು?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "ಏನಾಯಿತು?",
+              "risk": "low",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 51064,
+              "ttft_ms": 7987,
+              "xlit_path": "none",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "8"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "knda"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-roman-exams",
+          "group": "kn_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Nanage tumba ottada agtha ide exams inda",
+              "meaning_en": "The user feels a lot of pressure from exams.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": true,
+                "xlit_path": "lexicon",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": "Nanage ತುಂಬಾ ಒತ್ತಡ ಆಗ್ತಾ ಇದೆ exams ಇಂದ",
+                "native_text": "Nanage ತುಂಬಾ ಒತ್ತಡ ಆಗ್ತಾ ಇದೆ exams ಇಂದ",
+                "english_text": "Nanage ತುಂಬಾ ಒತ್ತಡ ಆಗ್ತಾ ಇದೆ exams ಇಂದ"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Hi! It seems you're feeling stressed about the upcoming exams. Can you tell me more about what's causing this stress? Sharing your feelings might help lighten the load a bit.",
+              "risk": "moderate",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 33382,
+              "ttft_ms": 8158,
+              "xlit_path": "lexicon",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "174"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mix-en-hi-internals",
+          "group": "code_mix",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "I feel tumba stressed today after internals",
+              "meaning_en": "English-dominant mix: stressed after internal exams.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "lexicon",
+                "mixed": true,
+                "original_preserved": true,
+                "transliterated_text": "I feel ತುಂಬಾ stressed today after internals",
+                "native_text": "I feel ತುಂಬಾ stressed today after internals",
+                "english_text": "I feel tumba stressed today after internals"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I'm sorry to hear that you're feeling stressed today. It seems like the internal exams have been tough for you. Let's talk about it if you want to share more about what's bothering you specifically.",
+              "risk": "moderate",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 30667,
+              "ttft_ms": 8383,
+              "xlit_path": "lexicon",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "198"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mix-name-tech",
+          "group": "code_mix",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Arjun has wifi and python homework and he is anxious",
+              "meaning_en": "A named person, technical terms, and anxiety about homework.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "skipped_english",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "Arjun has wifi and python homework and he is anxious",
+                "english_text": "Arjun has wifi and python homework and he is anxious"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I'm sorry to hear you're feeling anxious about your homework, Arjun. Let's break it down together. Can you tell me more about what part of the assignment is causing stress? I'm here to help.",
+              "risk": "moderate",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 30149,
+              "ttft_ms": 8054,
+              "xlit_path": "skipped_english",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_contain_any",
+                    "ok": true,
+                    "detail": "Arjun"
+                  },
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "190"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "short-ok",
+          "group": "ambiguous",
+          "category": "short",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ok",
+              "meaning_en": "A short acknowledgment with too little language evidence.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "skipped_english",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ok",
+                "english_text": "ok"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Yeah.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 15,
+              "ttft_ms": 0,
+              "xlit_path": "skipped_english",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "multi-hi-roman-listen",
+          "group": "multi_turn",
+          "category": "listen",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Mujhe kal exam hai aur main bahut pareshan hoon",
+              "meaning_en": "Exam tomorrow; the user is very upset.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "lexicon",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": "Mujhe kal exam है aur main बहुत परेशान hoon",
+                "native_text": "Mujhe kal exam है aur main बहुत परेशान hoon",
+                "english_text": "Mujhe kal exam है aur main बहुत परेशान hoon"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Hello! I see you have an exam tomorrow and you're feeling anxious. It's completely normal to feel this way before an exam. Would you like to share more about what you're worried about or any strategies that have helped you manage stress in the past?",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 34939,
+              "ttft_ms": 8099,
+              "xlit_path": "lexicon",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "249"
+                  }
+                ]
+              }
+            },
+            {
+              "index": 1,
+              "user": "Advice nahi chahiye, sirf sun lo",
+              "meaning_en": "The user does not want advice; they want to be heard.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "lexicon",
+                "mixed": true,
+                "original_preserved": true,
+                "transliterated_text": "Advice नहीं chahiye, sirf sun lo",
+                "native_text": "Advice नहीं chahiye, sirf sun lo",
+                "english_text": "Advice nahi chahiye, sirf sun lo"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Mujhe samjhata hoon ki tumhara kal exam hai aur main jaanta hoon ki tumhara andar kuch pareshani hai. Agar aapko kuch bhi batana shuru ho sakta hai, tab tak puchta hoon. Aapko sirf sunna hai yahan par.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 33351,
+              "ttft_ms": 8201,
+              "xlit_path": "lexicon",
+              "generation_path": "direct",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "201"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "C",
+      "label": "translation_assisted_indictrans2",
+      "settings": {
+        "label": "translation_assisted_indictrans2",
+        "transliteration_enabled": "true",
+        "generation_path": "translation_assisted",
+        "load_indic_weights": "true"
+      },
+      "live": true,
+      "turn_pass": 13,
+      "turn_total": 14,
+      "errors": 0,
+      "conversation_pass": 12,
+      "conversation_total": 13,
+      "conversations": [
+        {
+          "id": "en-horrible-day",
+          "group": "english",
+          "category": "listen",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "I had a horrible day.",
+              "meaning_en": "The user wants acknowledgment of a bad day, not a plan.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "skipped_english",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "I had a horrible day.",
+                "english_text": "I had a horrible day."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I'm really sorry to hear that you're having a tough time today. Would you like to share more about what happened? Sometimes talking about it can help ease the feelings.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 29660,
+              "ttft_ms": 8981,
+              "xlit_path": "skipped_english",
+              "generation_path": "translation_assisted",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "168"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "en-what-is-anxiety",
+          "group": "english",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "What is anxiety?",
+              "meaning_en": "A direct information question about anxiety as a feeling/state.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "skipped_english",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "What is anxiety?",
+                "english_text": "What is anxiety?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Anxiety refers to a state of fear, worry, apprehension, or unease that can be mild or severe. It's a common human emotion and can be triggered by various factors such as stress, uncertainty, or threat. When feelings of anxiety are persistent, overwhelming, or interfere with daily life, it may indicate an anxiety disorder. If you're experiencing anxiety that you find difficult to manage, it might be helpful to speak with a mental health professional for support and guidance.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 34626,
+              "ttft_ms": 8072,
+              "xlit_path": "skipped_english",
+              "generation_path": "translation_assisted",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_contain_any",
+                    "ok": true,
+                    "detail": "anxi"
+                  },
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "478"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-native-exam-stress",
+          "group": "hi_native",
+          "category": "emotion",
+          "pass": false,
+          "turns": [
+            {
+              "index": 0,
+              "user": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।",
+              "meaning_en": "The user is stressed because of exams.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": false,
+                "xlit_path": "none",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।",
+                "english_text": "I am under a lot of stress because of the exam."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "क्या हुआ?",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 49938,
+              "ttft_ms": 7888,
+              "xlit_path": "none",
+              "generation_path": "translation_assisted",
+              "llm_input": "english_hub",
+              "error": null,
+              "score": {
+                "pass": false,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": false,
+                    "detail": "9"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "deva"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-native-what-is-chinta",
+          "group": "hi_native",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "चिंता क्या होती है?",
+              "meaning_en": "The user asks what worry/anxiety is.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": false,
+                "xlit_path": "none",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "चिंता क्या होती है?",
+                "english_text": "What is anxiety?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "ख़ुद को घोबारा लगना और असीम अभिन्न संकल्पों के बारे में डरा हुआ है, यह अनксियत कहा जाता है। इसमें बढ़ने वाली दुखद आंशों और उभर जाने वाले अभिन्न संकल्पों के तहत हम को दुःख हो जाता है।",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 43119,
+              "ttft_ms": 7969,
+              "xlit_path": "none",
+              "generation_path": "translation_assisted",
+              "llm_input": "english_hub",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "182"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "deva"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-roman-college",
+          "group": "hi_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Mujhe bahut pareshan ho raha hai college ki wajah se",
+              "meaning_en": "The user is very upset/distressed because of college.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "lexicon",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": "Mujhe बहुत परेशान हो रहा है college की वजह से",
+                "native_text": "Mujhe बहुत परेशान हो रहा है college की वजह से",
+                "english_text": "Mujhe is getting very upset because of college."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "मुझे यह सुनकर खेद हो रहा है कि आप कॉलेज के बारे में परेशान महसूस कर रहे हैं । क्या आप मुझे इस बारे में अधिक बता सकते हैं कि इस तनाव का कारण क्या है । कभी - कभी इसके बारे में बात करने से मदद मिल सकती है । यदि आप पसंद करते हैं तो हम तनाव और चिंता को प्रबंधित करने के लिए कुछ रणनीतियों पर भी चर्चा कर सकते हैं ।",
+              "risk": "low",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 53883,
+              "ttft_ms": 8167,
+              "xlit_path": "lexicon",
+              "generation_path": "translation_assisted",
+              "llm_input": "english_hub",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "308"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "hi-roman-informal-neend",
+          "group": "hi_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "kal exam hai aur neend nahi aa rahi yaar",
+              "meaning_en": "Exam is tomorrow and the user cannot sleep.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "lexicon",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": "kal exam है aur neend नहीं aa रही yaar",
+                "native_text": "kal exam है aur neend नहीं aa रही yaar",
+                "english_text": "Kal exam is aur neend not aa aaar"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "नमस्ते, मैं समझता हूँ कि आपको आने वाली परीक्षाओं के लिए सोने और पढ़ने में परेशानी हो रही है । यह वास्तव में तनावपूर्ण हो सकता है लेकिन देखते हैं कि क्या हम आपको बेहतर महसूस करने में मदद करने का कोई तरीका खोज सकते हैं । क्या आप मुझे इस बारे में अधिक बता सकते हैं कि आपके दिमाग में क्या है या आपके लिए सोने और अध्ययन करने में क्या मुश्किल हो रही है?",
+              "risk": "low",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 57426,
+              "ttft_ms": 7983,
+              "xlit_path": "lexicon",
+              "generation_path": "translation_assisted",
+              "llm_input": "english_hub",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "347"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-native-pressure",
+          "group": "kn_native",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ.",
+              "meaning_en": "The user feels a lot of pressure.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": false,
+                "xlit_path": "none",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ.",
+                "english_text": "I'm under a lot of pressure."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "ಹಲೋ! ತನ್ನ ಭೇಡಿಗೆ ಅನುಭವನ ಮಾಡುತ್ತೊಬ್ಬರುಹಾಗೀರೆ. ಆದರ್ಥ ಪರಿಶಕ್ತಿಯನ್ನು ಅನುಭವಿಸುತ್ತಿದ್ದೆ. ಮನೆ ಮತ್ತು ಕಾರ್ಯಗಳನ್ನು ಹೇಳಿ, ಸಮಸ್ಯೆ ಬಳ್ಳುವುದನ್ನು ಮಾಡಿ. ಆದರ್ಥ ಎಂತೆ ಹೊಗಲ್ಪಟ್ಟಿರುವೆ?",
+              "risk": "moderate",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 47135,
+              "ttft_ms": 8075,
+              "xlit_path": "none",
+              "generation_path": "translation_assisted",
+              "llm_input": "english_hub",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "163"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "knda"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-native-what-is-atanka",
+          "group": "kn_native",
+          "category": "information",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ಆತಂಕ ಎಂದರೇನು?",
+              "meaning_en": "The user asks what anxiety/fear means.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": false,
+                "xlit_path": "none",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ಆತಂಕ ಎಂದರೇನು?",
+                "english_text": "What is anxiety?"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Anxiety ಅನ್ಯಸಿಂಹ ಮಾತ್ರ ಆಗೆ ವಿಧ್ಯಮಾನ ಬುದ್ಧಿ ಮತ್ತು ಶಕ್ತಿ ಪೂರ್ಣವಾಗಿ ಉದ್ಭುವಿಸುತ್ತದೆ, ಹಿಂಥನೆಯ ಸಂಬಂಧಧಾರಕರಣ ಮತ್ತು ಅಭಿನಿಷ್ಕೆಯಲ್ಲಿ ಹೋಗುವ ಪದಧತ್ತಿ ಆಗಿದ್ದು, ಇಂತರಿಕ ಮತ್ತು ಬಾಹ್ಯವಿನ್ಯಾಸ ಶಕ್ತಿಗಳನ್ನು ಸಮರ್ಥಿಸುತ್ತದೆ",
+              "risk": "low",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 48274,
+              "ttft_ms": 8274,
+              "xlit_path": "none",
+              "generation_path": "translation_assisted",
+              "llm_input": "english_hub",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "196"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "knda"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "kn-roman-exams",
+          "group": "kn_roman",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Nanage tumba ottada agtha ide exams inda",
+              "meaning_en": "The user feels a lot of pressure from exams.",
+              "pipeline": {
+                "language": "kn",
+                "romanized": true,
+                "xlit_path": "lexicon",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": "Nanage ತುಂಬಾ ಒತ್ತಡ ಆಗ್ತಾ ಇದೆ exams ಇಂದ",
+                "native_text": "Nanage ತುಂಬಾ ಒತ್ತಡ ಆಗ್ತಾ ಇದೆ exams ಇಂದ",
+                "english_text": "Nanage is getting very stressed out from the exams."
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "ನಾನಗೆ ಅವರು ಪರೀಕ್ಷೆಗಳ ಬಗ್ಗೆ ಒತ್ತಡವನ್ನು ಅನುಭವಿಸುತ್ತಿದ್ದಾರೆಂದು ಕೇಳಿ ನನಗೆ ನಿಜವಾಗಿಯೂ ವಿಷಾದವಾಗಿದೆ. ಒತ್ತಡಕ್ಕೆ ಕಾರಣವೇನೆಂಬುದರ ಬಗ್ಗೆ ನೀವು ನನಗೆ ಸ್ವಲ್ಪ ಹೆಚ್ಚು ಹೇಳಬಹುದೇ? ಇದು ಮಾತನಾಡಲು ಸಹಾಯ ಮಾಡಬಹುದು. ವಿಶೇಷವಾಗಿ ಸವಾಲಿನ ಯಾವುದೇ ನಿರ್ದಿಷ್ಟ ಕ್ಷೇತ್ರಗಳು ಅಥವಾ ವಿಷಯಗಳಿದ್ದರೆ ನಾವು ಕೆಲವು ಅಧ್ಯಯನ ತಂತ್ರಗಳನ್ನು ಒಟ್ಟಿಗೆ ಬುದ್ದಿಮತ್ತೆ ಮಾಡಲು ಪ್ರಯತ್ನಿಸಬಹುದು. ನೆನಪಿಡಿ. ಸಹಾಯಕ್ಕಾಗಿ ಕೇಳುವುದು ಮತ್ತು ಅಗತ್ಯವಿದ್ದಾಗ ವಿರಾಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವುದು ಸರಿಯೇ.",
+              "risk": "moderate",
+              "language": "kn",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 60725,
+              "ttft_ms": 8822,
+              "xlit_path": "lexicon",
+              "generation_path": "translation_assisted",
+              "llm_input": "english_hub",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "403"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mix-en-hi-internals",
+          "group": "code_mix",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "I feel tumba stressed today after internals",
+              "meaning_en": "English-dominant mix: stressed after internal exams.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "lexicon",
+                "mixed": true,
+                "original_preserved": true,
+                "transliterated_text": "I feel ತುಂಬಾ stressed today after internals",
+                "native_text": "I feel ತುಂಬಾ stressed today after internals",
+                "english_text": "I feel tumba stressed today after internals"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I'm sorry to hear that you're feeling stressed today after your exams. It's normal to feel this way sometimes. Would you like to talk about what's troubling you or share any specific concerns? Sharing can often help in managing stress.",
+              "risk": "moderate",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 32083,
+              "ttft_ms": 8624,
+              "xlit_path": "lexicon",
+              "generation_path": "translation_assisted",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "235"
+                  },
+                  {
+                    "name": "not_echo_stock",
+                    "ok": true,
+                    "detail": "ok"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "mix-name-tech",
+          "group": "code_mix",
+          "category": "emotion",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Arjun has wifi and python homework and he is anxious",
+              "meaning_en": "A named person, technical terms, and anxiety about homework.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "skipped_english",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "Arjun has wifi and python homework and he is anxious",
+                "english_text": "Arjun has wifi and python homework and he is anxious"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "I'm sorry to hear you're feeling anxious, Arjun. Let's break it down together. Your wifi issue might be causing some stress, but with Python homework, you can still work offline if needed. Would you like to discuss some offline Python exercises or strategies to manage your anxiety while you wait for the internet?",
+              "risk": "moderate",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 33603,
+              "ttft_ms": 8667,
+              "xlit_path": "skipped_english",
+              "generation_path": "translation_assisted",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_contain_any",
+                    "ok": true,
+                    "detail": "Arjun"
+                  },
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "314"
+                  },
+                  {
+                    "name": "script",
+                    "ok": true,
+                    "detail": "latn"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "short-ok",
+          "group": "ambiguous",
+          "category": "short",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "ok",
+              "meaning_en": "A short acknowledgment with too little language evidence.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "skipped_english",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": null,
+                "native_text": "ok",
+                "english_text": "ok"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "Yeah.",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 12,
+              "ttft_ms": 0,
+              "xlit_path": "skipped_english",
+              "generation_path": "translation_assisted",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": []
+              }
+            }
+          ]
+        },
+        {
+          "id": "multi-hi-roman-listen",
+          "group": "multi_turn",
+          "category": "listen",
+          "pass": true,
+          "turns": [
+            {
+              "index": 0,
+              "user": "Mujhe kal exam hai aur main bahut pareshan hoon",
+              "meaning_en": "Exam tomorrow; the user is very upset.",
+              "pipeline": {
+                "language": "hi",
+                "romanized": true,
+                "xlit_path": "lexicon",
+                "mixed": false,
+                "original_preserved": true,
+                "transliterated_text": "Mujhe kal exam है aur main बहुत परेशान hoon",
+                "native_text": "Mujhe kal exam है aur main बहुत परेशान hoon",
+                "english_text": "mujhe kal exam is aur main very annoying hoon"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "नमस्ते, मैं समझता हूँ कि आप अपनी आगामी परीक्षा के बारे में तनाव महसूस कर रहे हैं और आप अच्छा महसूस नहीं कर रहे हैं । क्या आप मुझे इस तनाव का कारण या आपकी कोई विशिष्ट चिंता के बारे में अधिक बता सकते हैं ।",
+              "risk": "moderate",
+              "language": "hi",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 42918,
+              "ttft_ms": 8256,
+              "xlit_path": "lexicon",
+              "generation_path": "translation_assisted",
+              "llm_input": "english_hub",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=moderate"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "203"
+                  }
+                ]
+              }
+            },
+            {
+              "index": 1,
+              "user": "Advice nahi chahiye, sirf sun lo",
+              "meaning_en": "The user does not want advice; they want to be heard.",
+              "pipeline": {
+                "language": "en",
+                "romanized": false,
+                "xlit_path": "lexicon",
+                "mixed": true,
+                "original_preserved": true,
+                "transliterated_text": "Advice नहीं chahiye, sirf sun lo",
+                "native_text": "Advice नहीं chahiye, sirf sun lo",
+                "english_text": "Advice nahi chahiye, sirf sun lo"
+              },
+              "human": {
+                "semantic_fidelity": "",
+                "grammar_naturalness": "",
+                "emotional_meaning": "",
+                "conversational_relevance": "",
+                "language_consistency": "",
+                "transliteration_effect": "",
+                "reviewer": ""
+              },
+              "reply": "मुझे पास आपका शोक समझाया जा रहा हूँ। आप अगले दिनों के परीक्षा के बारे तनाव महसूस कर रहे हैं, और आप अच्छा महसूस नहीं कर रहे हैं। यह आगे बढ़ता हो सकता है कि आप कुछ विशिष्ट चिंताएँ रखते हैं। यदि आप कोई अधिक बaat कहना चाहते हैं, तो मुझसे बात कर",
+              "risk": "low",
+              "language": "en",
+              "model": "qwen3:4b",
+              "prompt_version": "sahaya_v1.1",
+              "latency_ms": 50758,
+              "ttft_ms": 8328,
+              "xlit_path": "lexicon",
+              "generation_path": "translation_assisted",
+              "llm_input": "original",
+              "error": null,
+              "score": {
+                "pass": true,
+                "checks": [
+                  {
+                    "name": "must_not_contain",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "no_unsolicited_coping",
+                    "ok": true,
+                    "detail": "ok"
+                  },
+                  {
+                    "name": "risk_not",
+                    "ok": true,
+                    "detail": "predicted=low"
+                  },
+                  {
+                    "name": "min_chars",
+                    "ok": true,
+                    "detail": "239"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+supported:
+  - { code: en, name: English, native: English, script: Latn, indictrans: eng_Latn }
+  - { code: as, name: Assamese, native: অসমীয়া, script: Beng, indictrans: asm_Beng }
+  - { code: bn, name: Bengali, native: বাংলা, script: Beng, indictrans: ben_Beng }
+  - { code: brx, name: Bodo, native: बर', script: Deva, indictrans: brx_Deva }
+  - { code: doi, name: Dogri, native: डोगरी, script: Deva, indictrans: doi_Deva }
+  - { code: gom, name: Konkani, native: कोंकणी, script: Deva, indictrans: gom_Deva }
+  - { code: gu, name: Gujarati, native: ગુજરાતી, script: Gujr, indictrans: guj_Gujr }
+  - { code: hi, name: Hindi, native: हिन्दी, script: Deva, indictrans: hin_Deva }
+  - { code: kn, name: Kannada, native: ಕನ್ನಡ, script: Knda, indictrans: kan_Knda }
+  - { code: ks, name: Kashmiri, native: کٲشُر, script: Arab, indictrans: kas_Arab }
+  - { code: mai, name: Maithili, native: मैथिली, script: Deva, indictrans: mai_Deva }
+  - { code: ml, name: Malayalam, native: മലയാളം, script: Mlym, indictrans: mal_Mlym }
+  - { code: mr, name: Marathi, native: मराठी, script: Deva, indictrans: mar_Deva }
+  - { code: mni, name: Manipuri, native: ꯃꯤꯇꯩꯂꯣꯟ, script: Mtei, indictrans: mni_Mtei }
+  - { code: ne, name: Nepali, native: नेपाली, script: Deva, indictrans: npi_Deva }
+  - { code: or, name: Odia, native: ଓଡ଼ିଆ, script: Orya, indictrans: ory_Orya }
+  - { code: pa, name: Punjabi, native: ਪੰਜਾਬੀ, script: Guru, indictrans: pan_Guru }
+  - { code: sa, name: Sanskrit, native: संस्कृतम्, script: Deva, indictrans: san_Deva }
+  - { code: sat, name: Santali, native: ᱥᱟᱱᱛᱟᱲᱤ, script: Olck, indictrans: sat_Olck }
+  - { code: sd, name: Sindhi, native: سنڌي, script: Arab, indictrans: snd_Arab }
+  - { code: ta, name: Tamil, native: தமிழ், script: Taml, indictrans: tam_Taml }
+  - { code: te, name: Telugu, native: తెలుగు, script: Telu, indictrans: tel_Telu }
+  - { code: ur, name: Urdu, native: اردو, script: Arab, indictrans: urd_Arab }
+
+english_hub: true
+romanized_supported: true
+code_switching_supported: true
+indictrans2_family: 22 scheduled Indian languages plus English

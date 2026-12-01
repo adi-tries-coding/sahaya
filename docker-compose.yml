@@ -1,0 +1,45 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: sahaya
+      POSTGRES_PASSWORD: sahaya
+      POSTGRES_DB: sahaya
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    environment:
+      DATABASE_URL: postgresql+asyncpg://sahaya:sahaya@postgres:5432/sahaya
+      SECRET_KEY: docker-dev-secret-change
+      FRONTEND_ORIGIN: http://localhost:3000
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      LLM_PROVIDER: ollama
+      PYTHONPATH: /app/backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/backend/data
+      - ./config:/app/config
+      - ./knowledge:/app/knowledge
+    depends_on:
+      - postgres
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    environment:
+      NEXT_PUBLIC_API_PROXY: http://backend:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:

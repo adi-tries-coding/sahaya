@@ -1,0 +1,22 @@
+{
+  "brand": "Sahaya",
+  "tagline": "A courtyard to sit with what you carry.",
+  "notTherapist": "Sahaya is a support and information assistant, not a therapist, doctor, or emergency service.",
+  "signIn": "Sign in",
+  "signUp": "Create account",
+  "email": "Email",
+  "password": "Password",
+  "continue": "Continue",
+  "chat": "Conversation",
+  "tools": "Practices",
+  "journal": "Journal",
+  "mood": "Check-in",
+  "resources": "Human help",
+  "placeholder": "Write in English, हिंदी, ಕನ್ನಡ, or romanized…",
+  "send": "Send",
+  "sources": "Where this came from",
+  "crisisTitle": "Please reach a person",
+  "language": "Language",
+  "logout": "Sign out",
+  "disclaimer": "If you are in immediate danger, contact local emergency services. Tele-MANAS: 14416."
+}

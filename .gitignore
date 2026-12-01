@@ -1,0 +1,60 @@
+# Secrets
+.env
+.env.local
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+npm-debug.log*
+
+# Data and models (downloaded weights, vector indexes)
+backend/data/asr/
+backend/data/mt/
+backend/data/xlit/
+backend/data/emb/
+backend/data/tts/
+data/asr/
+data/mt/
+data/faiss/
+data/cache/
+data/ingestion/
+models/
+*.faiss
+*.index
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log
+backend/logs/
+
+# Local databases (accounts, journals, chats). Never publish these.
+*.db
+*.sqlite
+*.sqlite3
+
+# Eval scratch databases
+evaluation/results/_scratch/
+
+# TypeScript build info
+frontend/tsconfig.tsbuildinfo

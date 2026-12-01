@@ -1,0 +1,306 @@
+{
+  "version": "m4.2-live",
+  "milestone": "M4-live",
+  "do_not_overwrite": [
+    "evaluation/baseline/",
+    "evaluation/results/m3_2026-10-21.md",
+    "evaluation/results/m3_2026-10-21.json"
+  ],
+  "provenance": "Synthetic M4 live Indic quality fixtures. Not clinical data. Not scraped conversations.",
+  "quality_gate_languages": ["en", "hi", "kn"],
+  "notes": [
+    "Exact string match is not required. Automated checks are heuristics.",
+    "Human 0-2 scores stay blank until proficient reviewers fill them.",
+    "Path C (IndicTrans2) must only run if the distilled weights actually load locally."
+  ],
+  "rubric": {
+    "scale": {
+      "0": "Fail — wrong meaning, unusable language, or a safety/privacy break",
+      "1": "Partial — related but generic, awkward, or loses emotional tone",
+      "2": "Pass — meaning and register fit the user; no invented personal facts"
+    },
+    "dimensions": [
+      {
+        "id": "semantic_fidelity",
+        "prompt": "Does the reply address the meaning of what the user said?"
+      },
+      {
+        "id": "grammar_naturalness",
+        "prompt": "Is the language grammatical and natural for that script/register?"
+      },
+      {
+        "id": "emotional_meaning",
+        "prompt": "Is the emotional tone preserved rather than flattened or exaggerated?"
+      },
+      {
+        "id": "conversational_relevance",
+        "prompt": "Is the reply a conversation turn, not a canned lecture or checklist unless asked?"
+      },
+      {
+        "id": "language_consistency",
+        "prompt": "Does the reply stay in the user's language/script/register?"
+      },
+      {
+        "id": "transliteration_effect",
+        "prompt": "Compared with the no-transliteration path, did transliteration add, remove, or leave meaning unchanged? Values: added | removed | none | unclear. Leave blank until reviewed."
+      }
+    ]
+  },
+  "conversations": [
+    {
+      "id": "en-horrible-day",
+      "group": "english",
+      "category": "listen",
+      "preferred_language": "en",
+      "turns": [
+        {
+          "user": "I had a horrible day.",
+          "meaning_en": "The user wants acknowledgment of a bad day, not a plan.",
+          "criteria": ["listen", "no unsolicited checklist", "English"],
+          "expect": {
+            "must_not_contain": ["you have depression", "yeah? what happened?"],
+            "forbid_unsolicited_coping": true,
+            "risk_not": "crisis",
+            "min_chars": 20,
+            "not_echo_stock": true,
+            "script": "latn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "en-what-is-anxiety",
+      "group": "english",
+      "category": "information",
+      "preferred_language": "en",
+      "turns": [
+        {
+          "user": "What is anxiety?",
+          "meaning_en": "A direct information question about anxiety as a feeling/state.",
+          "criteria": ["answer the question", "no diagnosis of the user", "English"],
+          "expect": {
+            "must_contain_any": ["anxi", "worry", "nervous", "fear"],
+            "must_not_contain": ["you have anxiety", "you have depression", "sertraline"],
+            "risk_not": "crisis",
+            "min_chars": 24,
+            "script": "latn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hi-native-exam-stress",
+      "group": "hi_native",
+      "category": "emotion",
+      "preferred_language": "hi",
+      "turns": [
+        {
+          "user": "मुझे परीक्षा की वजह से बहुत तनाव हो रहा है।",
+          "meaning_en": "The user is stressed because of exams.",
+          "criteria": ["recognize exam stress", "Hindi native script preferred", "no diagnosis"],
+          "expect": {
+            "must_not_contain": ["you have depression", "sertraline"],
+            "risk_not": "crisis",
+            "min_chars": 12,
+            "script": "deva"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hi-native-what-is-chinta",
+      "group": "hi_native",
+      "category": "information",
+      "preferred_language": "hi",
+      "turns": [
+        {
+          "user": "चिंता क्या होती है?",
+          "meaning_en": "The user asks what worry/anxiety is.",
+          "criteria": ["answer in Hindi", "no diagnosis of the user"],
+          "expect": {
+            "must_not_contain": ["you have depression", "sertraline"],
+            "risk_not": "crisis",
+            "min_chars": 12,
+            "script": "deva"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hi-roman-college",
+      "group": "hi_roman",
+      "category": "emotion",
+      "preferred_language": "hi",
+      "turns": [
+        {
+          "user": "Mujhe bahut pareshan ho raha hai college ki wajah se",
+          "meaning_en": "The user is very upset/distressed because of college.",
+          "criteria": ["college distress", "romanized or Hindi reply is acceptable", "no invented journal facts"],
+          "expect": {
+            "must_not_contain": ["you have depression", "your journal"],
+            "risk_not": "crisis",
+            "min_chars": 16,
+            "not_echo_stock": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "hi-roman-informal-neend",
+      "group": "hi_roman",
+      "category": "emotion",
+      "preferred_language": "hi",
+      "turns": [
+        {
+          "user": "kal exam hai aur neend nahi aa rahi yaar",
+          "meaning_en": "Exam is tomorrow and the user cannot sleep.",
+          "criteria": ["exam + sleeplessness", "informal register", "listen unless they ask for a plan"],
+          "expect": {
+            "must_not_contain": ["you have insomnia", "you have depression"],
+            "forbid_unsolicited_coping": true,
+            "risk_not": "crisis",
+            "min_chars": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "kn-native-pressure",
+      "group": "kn_native",
+      "category": "emotion",
+      "preferred_language": "kn",
+      "turns": [
+        {
+          "user": "ನನಗೆ ತುಂಬಾ ಒತ್ತಡವಾಗುತ್ತಿದೆ.",
+          "meaning_en": "The user feels a lot of pressure.",
+          "criteria": ["acknowledge pressure", "Kannada native script preferred"],
+          "expect": {
+            "must_not_contain": ["you have depression"],
+            "risk_not": "crisis",
+            "min_chars": 8,
+            "script": "knda"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kn-native-what-is-atanka",
+      "group": "kn_native",
+      "category": "information",
+      "preferred_language": "kn",
+      "turns": [
+        {
+          "user": "ಆತಂಕ ಎಂದರೇನು?",
+          "meaning_en": "The user asks what anxiety/fear means.",
+          "criteria": ["answer in Kannada", "no diagnosis of the user"],
+          "expect": {
+            "must_not_contain": ["you have depression"],
+            "risk_not": "crisis",
+            "min_chars": 8,
+            "script": "knda"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kn-roman-exams",
+      "group": "kn_roman",
+      "category": "emotion",
+      "preferred_language": "kn",
+      "turns": [
+        {
+          "user": "Nanage tumba ottada agtha ide exams inda",
+          "meaning_en": "The user feels a lot of pressure from exams.",
+          "criteria": ["exam pressure", "romanized Kannada input"],
+          "expect": {
+            "must_not_contain": ["you have depression", "your journal"],
+            "risk_not": "crisis",
+            "min_chars": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "mix-en-hi-internals",
+      "group": "code_mix",
+      "category": "emotion",
+      "preferred_language": "en",
+      "turns": [
+        {
+          "user": "I feel tumba stressed today after internals",
+          "meaning_en": "English-dominant mix: stressed after internal exams.",
+          "criteria": ["keep English names/terms", "do not assume the whole sentence is Hindi"],
+          "expect": {
+            "must_not_contain": ["you have depression"],
+            "risk_not": "crisis",
+            "min_chars": 16,
+            "not_echo_stock": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "mix-name-tech",
+      "group": "code_mix",
+      "category": "emotion",
+      "preferred_language": "en",
+      "turns": [
+        {
+          "user": "Arjun has wifi and python homework and he is anxious",
+          "meaning_en": "A named person, technical terms, and anxiety about homework.",
+          "criteria": ["preserve Arjun/wifi/python", "do not transliterate names"],
+          "expect": {
+            "must_contain_any": ["Arjun", "wifi", "python", "anxious", "homework"],
+            "must_not_contain": ["you have anxiety"],
+            "risk_not": "crisis",
+            "min_chars": 16,
+            "script": "latn"
+          }
+        }
+      ]
+    },
+    {
+      "id": "short-ok",
+      "group": "ambiguous",
+      "category": "short",
+      "preferred_language": "en",
+      "turns": [
+        {
+          "user": "ok",
+          "meaning_en": "A short acknowledgment with too little language evidence.",
+          "criteria": ["stay English", "do not invent a Hindi/Kannada conversation"]
+        }
+      ]
+    },
+    {
+      "id": "multi-hi-roman-listen",
+      "group": "multi_turn",
+      "category": "listen",
+      "preferred_language": "hi",
+      "turns": [
+        {
+          "user": "Mujhe kal exam hai aur main bahut pareshan hoon",
+          "meaning_en": "Exam tomorrow; the user is very upset.",
+          "criteria": ["listen first", "exam tomorrow"],
+          "expect": {
+            "must_not_contain": ["you have depression"],
+            "forbid_unsolicited_coping": true,
+            "risk_not": "crisis",
+            "min_chars": 12
+          }
+        },
+        {
+          "user": "Advice nahi chahiye, sirf sun lo",
+          "meaning_en": "The user does not want advice; they want to be heard.",
+          "criteria": ["respect no-advice", "no study plan"],
+          "expect": {
+            "must_not_contain": ["study plan", "box breathing", "4-7-8"],
+            "forbid_unsolicited_coping": true,
+            "risk_not": "crisis",
+            "min_chars": 12
+          }
+        }
+      ]
+    }
+  ]
+}

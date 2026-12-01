@@ -1,0 +1,78 @@
+# Live / authoritative source registry. Do not hardcode URLs in application code.
+# trust_level: official | reputable | curated
+# type: api | rss | web | dataset
+# "live" is only claimed when last_success is set by the ingestion runner.
+
+sources:
+  - id: who_gho
+    name: WHO Global Health Observatory
+    type: api
+    enabled: true
+    trust_level: official
+    category: statistics
+    language: en
+    base_url: https://ghoapi.azureedge.net/api
+    notes: Free OData API, no key. Statistical indicators, not clinical advice.
+    robots_url: https://www.who.int/robots.txt
+    rate_limit_seconds: 2
+
+  - id: who_mh_facts
+    name: WHO Mental Health Fact Sheets
+    type: web
+    enabled: true
+    trust_level: official
+    category: education
+    language: en
+    urls:
+      - https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response
+      - https://www.who.int/news-room/fact-sheets/detail/depression
+      - https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders
+      - https://www.who.int/news-room/fact-sheets/detail/suicide
+    robots_url: https://www.who.int/robots.txt
+    rate_limit_seconds: 3
+
+  - id: datagov_in
+    name: Open Government Data India
+    type: api
+    enabled: true
+    trust_level: official
+    category: statistics
+    language: en
+    base_url: https://api.data.gov.in
+    requires_api_key: true
+    env_key: DATAGOV_API_KEY
+    notes: Free API key from data.gov.in. Skip if DATAGOV_API_KEY is empty.
+    rate_limit_seconds: 2
+
+  - id: mohfw_nmhp
+    name: National Mental Health Programme (MoHFW)
+    type: web
+    enabled: true
+    trust_level: official
+    category: professional_support
+    language: en
+    urls:
+      - https://dghs.mohfw.gov.in/national-mental-health-programme.php
+    robots_url: https://dghs.mohfw.gov.in/robots.txt
+    rate_limit_seconds: 3
+
+  - id: telemanas
+    name: Tele-MANAS (National Tele Mental Health Programme)
+    type: web
+    enabled: true
+    trust_level: official
+    category: professional_support
+    language: en
+    urls:
+      - https://telemanas.mohfw.gov.in/about
+    robots_url: https://telemanas.mohfw.gov.in/robots.txt
+    rate_limit_seconds: 3
+
+  - id: curated_kb
+    name: Sahaya curated educational knowledge base
+    type: dataset
+    enabled: true
+    trust_level: curated
+    category: education
+    path: knowledge/
+    notes: Static educational summaries with source URLs. Not labelled live unless re-ingested.

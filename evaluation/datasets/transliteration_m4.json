@@ -1,0 +1,58 @@
+{
+  "version": "m4.1",
+  "provenance": "Synthetic M4 transliteration fixtures. Not scraped. Native-script targets are lexicon expectations, not IndicXlit engine output.",
+  "cases": [
+    {
+      "id": "hi-roman",
+      "text": "Mujhe bahut stress ho raha hai college ki wajah se",
+      "expect_language": "hi",
+      "romanized": true,
+      "must_keep": ["college", "stress"],
+      "native_any": ["मुझे", "बहुत"]
+    },
+    {
+      "id": "kn-roman",
+      "text": "Nanage college stress inda tumba problem agtha ide",
+      "expect_language": "kn",
+      "romanized": true,
+      "must_keep": ["college", "stress", "problem"],
+      "native_any": ["ನನಗೆ", "ತುಂಬಾ"]
+    },
+    {
+      "id": "en-hi-mix",
+      "text": "I feel tumba stressed today after internals",
+      "expect_language": "en",
+      "romanized": false,
+      "must_keep": ["I feel", "stressed", "internals"],
+      "preserve_original": true
+    },
+    {
+      "id": "en-kn-mix",
+      "text": "I have tumba ottada from college",
+      "expect_language": "kn",
+      "romanized": true,
+      "must_keep": ["college"],
+      "native_any": ["ತುಂಬಾ", "ಒತ್ತಡ"],
+      "preserve_original": true
+    },
+    {
+      "id": "name-tech",
+      "text": "Arjun has wifi and python homework",
+      "expect_language": "en",
+      "must_keep": ["Arjun", "wifi", "python"]
+    },
+    {
+      "id": "ambiguous-short",
+      "text": "ok",
+      "expect_language": "en",
+      "romanized": false
+    },
+    {
+      "id": "informal-hi",
+      "text": "Mujhe bahut pareshan ho raha hai",
+      "expect_language": "hi",
+      "romanized": true,
+      "native_any": ["मुझे", "परेशान"]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahaya — A verandah for heavy days</title>
+<meta name="description" content="Sahaya is a support companion for heavy days, in Indian languages. Not a doctor, therapist, or emergency service.">
+<meta name="theme-color" content="#0c1a16">
+<link rel="icon" href="/landing/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Tiro+Devanagari+Hindi&display=swap">
+<link rel="stylesheet" href="/landing/css/site.css">
+<script>
+(function (d) {
+  var h = d.documentElement;
+  h.classList.add("js");
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) h.classList.add("motion");
+  if (!d.documentElement.scrollTop && window.scrollY < 20) {
+    d.addEventListener("DOMContentLoaded", function () {
+      var p = d.querySelector("[data-pre]");
+      if (p) p.classList.add("is-drawing");
+    });
+  }
+  setTimeout(function () { if (!window.__sahayaReady) { h.classList.remove("motion"); h.classList.add("static"); } }, 5000);
+})(document);
+</script>
+</head>
+<body>
+
+<svg class="defs" aria-hidden="true" focusable="false">
+  <symbol id="arrow-r" viewBox="0 0 48 12"><path d="M0 6h46M41 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+</svg>
+
+<div class="pre" data-pre aria-hidden="true">
+  <div class="pre_panel pre_panel--b"></div>
+  <div class="pre_panel pre_panel--a">
+    <div class="pre_in">
+      <p class="pre_word">Sahaya</p>
+      <p class="lbl pre_meta"><span>A verandah for heavy days</span><span class="pre_count" data-pre-count>00</span></p>
+    </div>
+  </div>
+</div>
+
+<a class="skip lbl" href="#top">Skip to content</a>
+
+<header class="bar" data-fx-el>
+  <a class="bar_brand" href="#top">Sahaya</a>
+  <nav aria-label="On this page">
+    <a class="lbl" href="#why">Why</a>
+    <a class="lbl" href="#problem">The evening</a>
+    <a class="lbl" href="#idea">The idea</a>
+    <a class="lbl" href="#how">How</a>
+  </nav>
+  <a class="lbl" href="/login">Sign in</a>
+  <a class="btn lbl" href="/signup">Create an account</a>
+</header>
+
+<main id="main">
+
+<section class="opening" id="top" data-theme="photo" aria-labelledby="hero-title">
+  <img src="/landing/assets/img/hero.jpg" alt="A dark forest in green mist" width="2214" height="1242" fetchpriority="high" decoding="async">
+  <div class="opening_scrim" aria-hidden="true"></div>
+  <div class="opening_copy">
+    <p class="lbl">Mental health support</p>
+    <h1 id="hero-title">Sahaya</h1>
+    <p class="opening_tag">A verandah for heavy days</p>
+    <p class="opening_lead">Support and information in Indian languages. Not a doctor, therapist, or emergency service.</p>
+  </div>
+</section>
+
+<section class="arch" id="why" data-theme="cream" aria-labelledby="why-title">
+  <div class="arch_shape">
+    <div class="arch_bg" data-arch-bg aria-hidden="true"></div>
+    <div class="wrap arch_in">
+      <p class="lbl" data-split="lines">Why Sahaya exists</p>
+      <h1 class="spread" id="why-title" data-spread><span class="spread_l">Somewhere before</span> <span class="spread_l">the spiral</span></h1>
+      <p class="txt arch_note" data-split="lines">A heavy day rarely arrives already named. Most of the time it is a person, a language, and nowhere to put it.</p>
+      <span class="rule" data-line></span>
+    </div>
+  </div>
+</section>
+
+<section class="problem" id="problem" data-theme="cream" aria-labelledby="problem-title">
+  <h2 class="d0 giant" id="problem-title"><span class="giant_line" data-giant="1">A heavy day</span><span class="giant_line" data-giant="-1">held alone</span></h2>
+  <div class="wrap problem_grid" data-slider aria-roledescription="carousel" aria-label="What a heavy day often looks like">
+    <div class="problem_side">
+      <div class="problem_say">
+        <p class="lbl" data-split="lines">The evening</p>
+        <p class="txt" data-split="lines">Most people do not need a diagnosis at 11pm. They need a place that answers in the language they actually think in.</p>
+      </div>
+      <ol class="steplist">
+        <li><button class="steplist_b is-on" type="button" data-goto="0"><span class="lbl steplist_n">01</span><span class="steplist_t">The day arrives</span></button></li>
+        <li><button class="steplist_b" type="button" data-goto="1"><span class="lbl steplist_n">02</span><span class="steplist_t">The words do not</span></button></li>
+        <li><button class="steplist_b" type="button" data-goto="2"><span class="lbl steplist_n">03</span><span class="steplist_t">The night gets long</span></button></li>
+        <li><button class="steplist_b" type="button" data-goto="3"><span class="lbl steplist_n">04</span><span class="steplist_t">You carry it alone</span></button></li>
+      </ol>
+      <div class="slider_ctrl">
+        <span class="lbl slider_num"><span data-cur>01</span><span class="slider_prog"><i data-prog></i></span><span data-next-num>04</span></span>
+        <div class="slider_btns">
+          <button class="slider_btn" type="button" data-prev aria-label="Previous step"><svg><use href="#arrow-r"/></svg></button>
+          <button class="slider_btn slider_btn--next" type="button" data-next aria-label="Next step"><span class="lbl">Next</span><svg><use href="#arrow-r"/></svg></button>
+        </div>
+      </div>
+      <p class="sr" aria-live="polite" data-live></p>
+    </div>
+    <div class="slider">
+      <div class="slider_view">
+        <article class="slide is-active" data-slide aria-roledescription="slide" aria-label="1 of 4">
+          <h3 class="d3">The day arrives</h3>
+          <p class="txt">An exam, a fight, a silence. It does not come with a label.</p>
+        </article>
+        <article class="slide" data-slide aria-roledescription="slide" aria-label="2 of 4">
+          <h3 class="d3">The words do not</h3>
+          <p class="txt">English is what the forms expect. It is not always the language of the feeling.</p>
+        </article>
+        <article class="slide" data-slide aria-roledescription="slide" aria-label="3 of 4">
+          <h3 class="d3">The night gets long</h3>
+          <p class="txt">Searching at midnight returns a crowd of voices, and no one who stays.</p>
+        </article>
+        <article class="slide" data-slide aria-roledescription="slide" aria-label="4 of 4">
+          <h3 class="d3">You carry it alone</h3>
+          <p class="txt">And the next morning it is still yours.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote" id="idea" data-theme="ink" aria-labelledby="idea-title">
+  <div class="wrap quote_in">
+    <p class="lbl" data-split="lines">The idea behind Sahaya</p>
+    <h2 class="d2 quote_text" id="idea-title"><span data-split="lines">A night you cannot name</span> <span data-split="lines">is a night you are</span> <span class="scr" data-split="words">carrying</span></h2>
+  </div>
+</section>
+
+<section class="how" id="how" data-theme="paper" aria-labelledby="how-title">
+  <div class="wrap">
+    <header class="how_head" data-grow>
+      <p class="lbl" data-split="lines">How it works</p>
+      <h2 class="d2" id="how-title"><span data-split="lines">One message in,</span> <span data-split="lines">a careful</span> <span data-split="lines">reply <em class="scr">out</em></span></h2>
+      <p class="txt how_intro" data-split="lines">Four steps, always in this order. Sahaya does not diagnose along the way.</p>
+    </header>
+    <ol class="steps">
+      <li class="step">
+        <div class="step_copy">
+          <span class="step_n" aria-hidden="true">01</span>
+          <h3 class="d3" data-split="lines">Write in the language you think in</h3>
+          <p class="txt" data-split="lines">English, Hindi, Kannada, or a mix. Romanized Hindi and Kannada are read as themselves.</p>
+          <span class="rule" data-line></span>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step_copy">
+          <span class="step_n" aria-hidden="true">02</span>
+          <h3 class="d3" data-split="lines">Safety runs before the reply</h3>
+          <p class="txt" data-split="lines">If the message sounds like a crisis, Sahaya does not improvise. It shows a prepared note and Tele-MANAS 14416.</p>
+          <span class="rule" data-line></span>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step_copy">
+          <span class="step_n" aria-hidden="true">03</span>
+          <h3 class="d3" data-split="lines">A note, not a diagnosis</h3>
+          <p class="txt" data-split="lines">Ordinary distress opens a short library note, on stress, sleep, mood, or asking for help in India.</p>
+          <span class="rule" data-line></span>
+        </div>
+      </li>
+      <li class="step">
+        <div class="step_copy">
+          <span class="step_n" aria-hidden="true">04</span>
+          <h3 class="d3" data-split="lines">You can see what it used</h3>
+          <p class="txt" data-split="lines">The reply names its sources. A second check rewrites anything that sounds like a diagnosis.</p>
+          <span class="rule" data-line></span>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<footer class="end" data-theme="ink">
+  <div class="wrap end_in">
+    <p class="txt">Sahaya is not a doctor, therapist, or emergency service. In a crisis, Tele-MANAS 14416.</p>
+    <a class="lbl" href="/signup">Create an account</a>
+    <a class="lbl" href="/login">Sign in</a>
+    <p class="lbl">© 2026 Sahaya</p>
+  </div>
+</footer>
+
+<script src="/landing/assets/vendor/lenis.min.js" defer></script>
+<script src="/landing/assets/vendor/gsap.min.js" defer></script>
+<script src="/landing/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/landing/assets/vendor/SplitText.min.js" defer></script>
+<script src="/landing/js/site.js" defer></script>
+</body>
+</html>
